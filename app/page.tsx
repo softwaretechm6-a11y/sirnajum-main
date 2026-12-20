@@ -9,6 +9,7 @@ const fontVars = {
 } as React.CSSProperties;
 
 /* ───────────────── Data ───────────────── */
+// hani
 
 const courses = [
   { mark: "MC", level: "Medical entry", group: "Entry Tests", title: "MCAT Preparation", description: "Complete MCAT preparation with practice tests, chapter-wise MCQs and mock exams.", grad: "from-[#F5B027] to-[#E8920C]", text: "text-[#B77A00]", tint: "bg-[#FFF6E0]", glow: "hover:shadow-[0_30px_60px_-20px_rgba(232,146,12,0.45)]" },
